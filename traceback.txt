@@ -1,0 +1,33 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+  File "game/script.rpy", line 7, in script
+    $ config.keymap['skip'].remove('K_RCTRL')
+  File "game/script.rpy", line 7, in <module>
+    $ config.keymap['skip'].remove('K_RCTRL')
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+ValueError: list.remove(x): x not in list
+
+-- Full Traceback ------------------------------------------------------------
+
+Traceback (most recent call last):
+  File "game/script.rpy", line 7, in script
+    $ config.keymap['skip'].remove('K_RCTRL')
+  File "renpy/ast.py", line 1187, in execute
+    renpy.python.py_exec_bytecode(self.code.bytecode, self.hide, store=self.store)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "renpy/python.py", line 1273, in py_exec_bytecode
+    exec(bytecode, globals, locals)
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "game/script.rpy", line 7, in <module>
+    $ config.keymap['skip'].remove('K_RCTRL')
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "renpy/common/00keymap.rpy", line 28, in remove
+    _list.remove(self, a)
+    ~~~~~~~~~~~~^^^^^^^^^
+ValueError: list.remove(x): x not in list
+
+Windows-11-10.0.26200-SP0 AMD64
+Ren'Py 8.5.2.26010301
+DUNE DWELLER 0.1
+Mon Mar  9 14:35:42 2026

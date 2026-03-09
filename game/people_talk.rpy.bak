@@ -1,0 +1,45 @@
+screen sam:
+    imagebutton:
+        idle "sambtn_idle.png"
+        hover "sambtn_hover.png"
+        xalign 0.21852
+        yalign 0.611
+        action Jump("talk_sam")
+
+label talk_sam:
+    call hide_hud
+    scene sam_bgblur with dissolve
+    show sam_1 with dissolve
+    sam "What's up?"
+    hide sam_1
+    show sam_2
+    menu base:
+        "<Shop>":
+            jump sam_shop
+        "<Talk>":
+            jump sam_talk
+        "<Leave>":
+            jump sam_leave
+
+
+label sam_leave:
+    scene soldiersrest_sam with dissolve
+    show screen sam
+    call show_hud
+    $ renpy.pause(hard=True)
+
+label sam_talk:
+    hide sam_2
+    show sam_1
+    sam "Everything's alright?"
+    show sam_2
+    jump base
+
+label sam_shop:
+    hide sam_2
+    show sam_1
+    sam "Take a look."
+    hide sam_1
+    show sam_shop
+    show screen shop
+    $ renpy.pause(hard=True)

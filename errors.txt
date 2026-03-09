@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/shop.rpy", line 18: the action keyword argument was not given a value.
+    textbutton "item" action
+                            ^
+
+Ren'Py Version: Ren'Py 8.5.2.26010301
+Mon Mar  9 14:35:07 2026
